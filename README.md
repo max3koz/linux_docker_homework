@@ -12,7 +12,7 @@ where:
 
 Use command:
 ```commandline
-sudo docker network create non-default_brigth-network
+sudo docker network create non-default-brigth-network
 ```
 where: 
     - non-default_brigth-network - is custom bright-net
@@ -61,10 +61,10 @@ sudo docker run -it --rm \
 ```
 
 ## 3.4 Commands to verify containers connectivity between container
-Verify ping between server and client container in both way by commands:
+Verify ping between server and client container
 ```commandline
 docker exec -it client ping server
-docker exec -it client ping client
+docker exec -it server ping client
 ```
 Expected results: ping successfully
 
